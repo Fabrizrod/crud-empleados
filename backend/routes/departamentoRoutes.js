@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const { getDepartamentos, createDepartamento, updateDepartamento, deleteDepartamento } = require('../controllers/departamentoController');
+
+router.get('/', getDepartamentos);    
+router.post('/', createDepartamento); 
+router.put('/:id', updateDepartamento);
+router.delete('/:id', deleteDepartamento); 
+
+module.exports = router;
